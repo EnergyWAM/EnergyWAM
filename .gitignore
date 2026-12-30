@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Logs, checkpoints, and data
+*.log
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.pkl
+*.npz
+*.npy
+wandb/
+outputs/
+checkpoints/
+data/
+datasets/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
