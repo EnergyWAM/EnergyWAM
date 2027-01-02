@@ -6,7 +6,7 @@
 
 ### JEPA-Based World Action Modeling with Spatiotemporal Planning Potentials for Autonomous Driving
 
-**Yulong Bai**<sup>1</sup>, **Jiatong Du**<sup>1</sup>, **Xiao Chen**<sup>1</sup>, **Hui Sun**<sup>2</sup>, **Yanjun Huang**<sup>1*</sup>
+**Yulong Bai**<sup>1</sup>, **Jiatong Du**<sup>1</sup>, **Xiao Chen**<sup>1</sup>, **Hui Sun**<sup>2</sup>, **Qian Zhang**<sup>2</sup>, **Yanjun Huang**<sup>1*</sup>
 
 <sup>1</sup>Tongji University &nbsp;&middot;&nbsp; <sup>2</sup>Horizon Robotics &nbsp;&middot;&nbsp; <sup>*</sup>Corresponding author
 
@@ -75,7 +75,7 @@ If you find EnergyWAM helpful for your research, please consider citing:
 ```bibtex
 @misc{energywam,
   title  = {{EnergyWAM}: {JEPA}-Based World Action Modeling with Spatiotemporal Planning Potentials for Autonomous Driving},
-  author = {Yulong Bai and Jiatong Du and Xiao Chen and Hui Sun and Yanjun Huang},
+  author = {Yulong Bai and Jiatong Du and Xiao Chen and Hui Sun and Qian Zhang and Yanjun Huang},
   year   = {2027},
   url    = {https://energywam.github.io}
 }
